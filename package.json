@@ -1,0 +1,45 @@
+{
+  "name": "flowbite-react-template-react-router-framework",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "react-router build",
+    "dev": "react-router dev",
+    "start": "react-router-serve ./build/server/index.js",
+    "preview": "serve ./build/client -l 5173",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "typecheck": "react-router typegen && tsc",
+    "build:pages": "react-router build --format=fs-routes --out-dir=./docs/ ",
+    "predeploy": "bun run build",
+    "deploy": "gh-pages -d build/client"
+  },
+  "dependencies": {
+    "@react-router/fs-routes": "^7.11.0",
+    "@react-router/node": "^7.7.0",
+    "@react-router/serve": "^7.7.0",
+    "flowbite-react": "^0.12.4",
+    "isbot": "^5.1.28",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router": "^7.7.0",
+    "tailwind-merge": "^3.4.0",
+    "tone": "^15.1.22"
+  },
+  "devDependencies": {
+    "@react-router/dev": "^7.7.0",
+    "@tailwindcss/vite": "^4.1.11",
+    "@types/node": "^24.0.15",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "gh-pages": "^6.3.0",
+    "prettier": "^3.6.2",
+    "prettier-plugin-tailwindcss": "^0.6.14",
+    "react-router-devtools": "^5.0.6",
+    "serve": "^14.2.5",
+    "tailwindcss": "^4.1.11",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.5",
+    "vite-tsconfig-paths": "^5.1.4"
+  }
+}
